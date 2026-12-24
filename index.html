@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Site Name</title>
+  <meta name="description" content="A short description of your website.">
+
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+      color: #202124;
+      background: #f6f8fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+    }
+
+    header, main, footer {
+      width: min(900px, 100% - 2rem);
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 3rem 0 1rem;
+    }
+
+    nav a {
+      margin-right: 1rem;
+      color: #0969da;
+      text-decoration: none;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .card {
+      margin: 1.5rem 0;
+      padding: 1.5rem;
+      background: white;
+      border: 1px solid #d1d9e0;
+      border-radius: 12px;
+    }
+
+    footer {
+      padding: 2rem 0;
+      color: #59636e;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Your Site Name</h1>
+    <p>A short introduction to your site.</p>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p>Write a little about yourself, your organization, or this website.</p>
+    </section>
+
+    <section class="card" id="research">
+      <h2>Research</h2>
+      <ul>
+        <li><a href="https://github.com/your-name/project-one">Project One</a> — a short description.</li>
+        <li><a href="https://github.com/your-name/project-two">Project Two</a> — a short description.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
