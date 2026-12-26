@@ -54,28 +54,28 @@
   </style>
 </head>
 
-<body>
   <header>
     <h1>Activating Lab</h1>
-    <p>A short introduction to your site.</p>
     <nav aria-label="Main navigation">
-      <a href="/#about">About</a>
-      <a href="/#blog">Blog</a>
-      <a href="/#contact">Contact</a>
+      <a href="./#about">About</a>
+      <a href="./#blog">Blog</a>
+      <a href="./#contact">Contact</a>
     </nav>
   </header>
 
+
   <main>
-    <section class="card" id="about">
-      <h2>About</h2>
-      <p>Activating Lab explores the human engineer’s intuition through cooperative experiments with second intelligences.</p>
-    </section>
 
     <section class="card" id="blog">
       <h2>Blog</h2>
       <ul>
-        <li><a href="https://github.com/ActivatingLab/The-Distant-Of-Freedom">The Distance of Freedom</a> — A theoretical framework relating measurement, metric gaming, and autonomy.</li>
+        <li><a href="./the.morality.paper.blog.html">The Distance of Freedom</a>: A theoretical framework relating measurement, metric gaming, and autonomy.</li>
       </ul>
+    </section>
+
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p>Activating Lab explores the human engineer's intuition through cooperative experiments with second intelligences.</p>
     </section>
 
     <section class="card" id="contact">
@@ -89,6 +89,9 @@
   </footer>
 
   <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
